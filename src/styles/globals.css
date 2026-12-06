@@ -1,0 +1,13 @@
+/* Tailwind theme and utilities only. Preflight is left out on purpose: the scrapbook's
+   paper, type and spacing are hand-tuned and must not be reset. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Order matters: later files refine earlier ones. */
+@import "./scene.css";
+@import "./scrapbook.css";
+@import "./interface.css";
+@import "./typography.css";
+@import "./artifacts.css";
+@import "./animations.css";

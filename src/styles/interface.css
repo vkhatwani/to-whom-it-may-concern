@@ -1,0 +1,29 @@
+/* Title bar, page controls, chapter cards and the title screen. */
+/* chrome */
+.tb{min-height:44px;padding:0 16px;border:0;background:var(--noise),#e7d9b8;color:#2a1a10;font:15px 'Special Elite',monospace;cursor:pointer;clip-path:polygon(2% 8%,30% 0,62% 6%,98% 2%,100% 60%,97% 100%,55% 94%,20% 100%,0 88%)}
+.tb:hover{background:var(--noise),#f3e6c8}
+.ctl{position:fixed;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:14px}
+.ctl button{width:118px;height:44px;border:0;background:var(--img-button-back) center/contain no-repeat;cursor:pointer;filter:drop-shadow(0 3px 5px rgba(0,0,0,.6));color:transparent;font-size:1px}
+.ctl #next{background-image:var(--img-button-next)}
+.ctl button:disabled{opacity:.3;cursor:default}
+.ctl span{font:14px 'Special Elite',monospace;color:#e3cfa6;min-width:170px;text-align:center;white-space:nowrap;text-shadow:0 1px 3px #000}
+/* overlays */
+.chap{position:fixed;inset:0;z-index:45;background:radial-gradient(ellipse at 50% 45%,#1a110c,#030304 70%);display:grid;place-content:center;text-align:center;opacity:0;pointer-events:none;transition:opacity .6s;cursor:pointer;padding:24px}
+.chap.show{opacity:1;pointer-events:auto}
+.chap p{margin:0;font:clamp(14px,2vw,18px) 'Special Elite',monospace;letter-spacing:.3em;color:#b98a5a}
+.chap h2{margin:12px 0 0;font:clamp(30px,5vw,54px)/1.08 'Special Elite',monospace;color:#ecdcbc;min-height:1.1em;text-wrap:balance}
+.chap span{display:block;width:0;height:2px;margin:18px auto 0;background:#b98a5a;transition:width 1.4s .3s}
+.chap.show span{width:140px}
+.intro{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:24px;transition:opacity 1.2s;background:#040405;overflow:hidden}
+.intro::before{content:"";position:absolute;inset:-20px;background:var(--img-room) center/cover;filter:blur(5px) brightness(.3) saturate(.75);transform:scale(1.05)}
+.intro::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 30%,#000 90%);pointer-events:none}
+.intro.gone{opacity:0;pointer-events:none}
+.ib{position:relative;z-index:1;text-align:center;width:min(100%,760px)}
+.ib .box{width:min(460px,86vw);margin:0 auto 10px;display:block;border-radius:3px;box-shadow:0 24px 40px #000;filter:brightness(.85) saturate(.85);-webkit-mask:radial-gradient(ellipse 72% 70% at 50% 50%,#000 60%,transparent 100%);mask:radial-gradient(ellipse 72% 70% at 50% 50%,#000 60%,transparent 100%)}
+.ib h1{margin:16px 0 8px;font:clamp(30px,5vw,50px)/1.05 'Special Elite',monospace;color:#ecdcbc;min-height:1.1em}
+.ib h1 i{font-style:normal;animation:blink 1s steps(1) infinite;color:#b98a5a}
+.ib p{margin:0 0 6px;font:15px 'Special Elite',monospace;color:#a48c6a;letter-spacing:.06em}
+.ib .sub{margin:0 0 24px;font:italic 16px Georgia,serif;color:#8d7a60;letter-spacing:0}
+.ib .btn{border-color:#b98a5a}
+@media(max-width:640px){.ctl span{min-width:110px;font-size:12px}.ctl button{width:96px}}
+@media(prefers-reduced-motion:reduce){.warm,.grain{animation:none}*{transition-duration:.01s!important;animation-duration:.01s!important}}

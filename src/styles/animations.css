@@ -1,0 +1,10 @@
+/* Shared keyframes, the page turn, and reduced-motion overrides. */
+@keyframes shade{50%{background:linear-gradient(90deg,rgba(20,10,4,.6),rgba(20,10,4,.2))}}
+@keyframes fl{0%{opacity:.8}20%{opacity:1}38%{opacity:.86}60%{opacity:.97}100%{opacity:.82}}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-14px,9px)}50%{transform:translate(10px,-12px)}75%{transform:translate(-6px,-4px)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes leafForward{from{transform:rotateY(0deg)}to{transform:rotateY(-180deg)}}
+@keyframes leafBack{from{transform:rotateY(-180deg)}to{transform:rotateY(0deg)}}
+.leaf.turn-forward{animation:leafForward 1.05s cubic-bezier(.45,.05,.3,1) forwards}
+.leaf.turn-back{animation:leafBack 1.05s cubic-bezier(.45,.05,.3,1) forwards}

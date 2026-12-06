@@ -1,0 +1,30 @@
+/* ---------- typography tokens: one hand per character ---------- */
+@font-face{font-family:'Kalam';font-weight:300;font-display:swap;src:url(../assets/fonts/kalam-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Kalam';font-weight:400;font-display:swap;src:url(../assets/fonts/kalam-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Kalam';font-weight:700;font-display:swap;src:url(../assets/fonts/kalam-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-weight:400;font-display:swap;src:url(../assets/fonts/caveat-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-weight:600;font-display:swap;src:url(../assets/fonts/caveat-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-weight:700;font-display:swap;src:url(../assets/fonts/caveat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Handlee';font-weight:400;font-display:swap;src:url(../assets/fonts/handlee-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Special Elite';font-weight:400;font-display:swap;src:url(../assets/fonts/special-elite-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-weight:700;font-display:swap;src:url(../assets/fonts/playfair-display-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-weight:900;font-display:swap;src:url(../assets/fonts/playfair-display-latin-900-normal.woff2) format('woff2')}
+:root{--hand-elias:'Kalam','Comic Sans MS',cursive;--hand-mara:'Caveat','Segoe Print',cursive;--hand-june:'Handlee','Comic Sans MS',cursive;--type:'Special Elite','Courier New',monospace;--news:Georgia,'Times New Roman',serif;--news-head:'Playfair Display',Georgia,serif;
+ --ink-elias:#26304a;--ink-elias-child:#44597f;--ink-mara:#5b2a4a;--ink-mara-child:#3c2a78;--ink-june:#2d4a3c;--ink-june-child:#7a3f9e}
+.handwriting-elias{font-family:var(--hand-elias);font-weight:400;color:var(--ink-elias);letter-spacing:-.15px}
+.handwriting-mara{font-family:var(--hand-mara);font-weight:400;color:var(--ink-mara)}
+.handwriting-june{font-family:var(--hand-june);font-weight:400;color:var(--ink-june)}
+.handwriting-child{letter-spacing:.6px;word-spacing:2px}
+.handwriting-elias.handwriting-child{font-weight:400;color:var(--ink-elias-child)}
+.handwriting-mara.handwriting-child{font-weight:700;color:var(--ink-mara-child)}
+.handwriting-june.handwriting-child{color:var(--ink-june-child)}
+.handwriting-child p{transform:rotate(var(--cr,0deg))}
+.typewriter-document{font-family:var(--type);color:#24282c}
+.newspaper-text{font-family:var(--news);color:#1d1a16}
+.community{font-family:var(--news);font-style:italic;color:#3a2f24}
+/* Elias unravelling: same hand, more pressure, less control */
+.frantic{color:#161c30}
+.frantic.lv1{font-weight:400;letter-spacing:-.2px}
+.frantic.lv2{font-weight:400;letter-spacing:-.45px;word-spacing:-1px}
+.frantic.lv3{font-weight:400;letter-spacing:-.6px;word-spacing:-2px;color:#0f1426}
+.frantic b,.crump b{font-weight:700}
