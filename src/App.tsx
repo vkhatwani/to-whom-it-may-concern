@@ -7,6 +7,7 @@ import { PageSpread, type PageTurn } from './components/scrapbook/PageSpread';
 import { Scene } from './components/scrapbook/Scene';
 import { epilogue, pages } from './data/narrative';
 import { InteractionResetContext } from './hooks/interactionReset';
+import { useAmbientMusic } from './hooks/useAmbientMusic';
 import { useSceneFit } from './hooks/useSceneFit';
 import { TitlePage } from './pages/TitlePage';
 
@@ -28,6 +29,7 @@ export default function App() {
   const pendingFocus = useRef(false);
 
   const narrow = useSceneFit(visibleHalf);
+  const { muted, start: startMusic, toggleMute } = useAmbientMusic();
 
   const showChapterCard = useCallback((page: number) => {
     if (!prefersReducedMotion()) setChapterCard({ page, key: Date.now() });
@@ -89,6 +91,7 @@ export default function App() {
   });
 
   const begin = () => {
+    startMusic();
     setTitleVisible(false);
     showChapterCard(pageIndex);
     pendingFocus.current = true;
@@ -133,8 +136,9 @@ export default function App() {
         <Scene mood={page.mood} onSwipe={go}>
           <PageSpread pageIndex={pageIndex} turn={turn} onTurnEnd={finishTurn} leftRef={leftPage} rightRef={rightPage} />
         </Scene>
-        <div className="fixed left-3.5 top-3 z-20">
+        <div className="fixed left-3.5 top-3 z-20 flex gap-2">
           <button type="button" className="tb" onClick={() => setTitleVisible(true)}>&larr; Title</button>
+          <button type="button" className="tb" aria-pressed={muted} onClick={toggleMute}>{muted ? 'Music: off' : 'Music: on'}</button>
         </div>
         <PageNavigation
           label={label}

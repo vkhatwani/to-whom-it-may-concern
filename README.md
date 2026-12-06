@@ -135,6 +135,7 @@ An academic interaction design and narrative design project by **Vanshika Khatwa
 - Concept, narrative, characters, art direction and research framing: Vanshika Khatwani.
 - Illustrations and photographs: generated with AI image tools and art-directed and supplied by the author.
 - Development: built with AI assistance (Claude, by Anthropic). This includes the code-drawn elements: the children's crayon drawings, the handmade card art, the doodles and the obscured exhibit image.
+- Music: "Mysterious Fog, Curious Discovery" by [Alex Morgan](https://pixabay.com/users/alex-morgan-54692529/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=575877) from [Pixabay](https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=575877).
 - Fonts: Kalam, Caveat, Handlee, Playfair Display (SIL Open Font License) and Special Elite (Apache License 2.0), distributed via Fontsource.
 
 ## Disclaimer
