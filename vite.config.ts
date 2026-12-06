@@ -2,8 +2,8 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
-// A relative base lets the built site run from any folder or sub-path (GitHub Pages, Netlify, a local file server).
+// GitHub Pages serves this project site from /to-whom-it-may-concern/.
 export default defineConfig({
-  base: './',
+  base: '/to-whom-it-may-concern/',
   plugins: [react(), tailwindcss()],
 });
